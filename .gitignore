@@ -1,0 +1,23 @@
+# --- Frontend ---
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+
+# --- Backend ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/.env
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+
+# --- OS / editors ---
+.DS_Store
+.vscode/
+.idea/
